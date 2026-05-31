@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Home Rental System</string>
+    <string name="started">Get Started</string>
+    <string name="welcome">Welcome to Home Rental System</string>
+    <string name="logo">logo</string>
+    <string name="enter_email">   Enter Email ID</string>
+    <string name="enter_username">   Enter User Name</string>
+    <string name="enter_password">   Enter Password</string>
+    <string name="enter_confirm_password">   Enter Confirm Password</string>
+    <string name="login">LOGIN</string>
+    <string name="not_a_member">not a member</string>
+    <string name="sign_up_here">sign Up here</string>
+    <string name="sign_In_here">sign In here</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="already_have_account">Already Have Account?</string>
+
+
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+
+
+    <array name="period">
+        <item>Monthly</item>
+        <item>Yearly</item>
+    </array>
+    <array name="roles">
+        <item>Owner</item>
+        <item>Renter</item>
+    </array>
+</resources>

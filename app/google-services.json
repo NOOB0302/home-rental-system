@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "140007938365",
+    "project_id": "home-rental-system",
+    "storage_bucket": "home-rental-system.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:140007938365:android:a185279b599ff070db4d54",
+        "android_client_info": {
+          "package_name": "com.example.homerentalsystem"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "140007938365-79e7vjradj08g3rjt65gfc4k73d15piu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.homerentalsystem",
+            "certificate_hash": "4f153f553c061a8e52024f6ce7eba56cac7b583d"
+          }
+        },
+        {
+          "client_id": "140007938365-3at0bahkmcrm24sekgnvqngi8eonhi58.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDBKcR5szoGJ99yOHfbL1_1PCYXBW3HPXc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "140007938365-3at0bahkmcrm24sekgnvqngi8eonhi58.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

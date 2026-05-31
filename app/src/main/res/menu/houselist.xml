@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item android:id="@+id/menuSearch"
+        android:title="Search"
+        android:icon="@android:drawable/ic_menu_search"
+        app:actionViewClass="android.widget.SearchView"
+        app:showAsAction="always"/>
+    <item android:id="@+id/refresh"
+        android:icon="@drawable/baseline_refresh_24"
+        app:showAsAction="ifRoom"
+        android:actionViewClass="android.widget.ProgressBar"/>
+    <item
+        android:id="@+id/clearAllAds"
+        android:orderInCategory="100"
+        android:enabled="false"
+        android:title="Clear All"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/addNewAd"
+        android:title="Add new home ad"
+        android:enabled="false"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/support"
+        android:title="Customer support"
+        app:showAsAction="never"/>
+    <item
+        android:id="@+id/sortByPrice"
+        android:title="Sort By Price"
+        app:showAsAction="never"/>
+</menu>

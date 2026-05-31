@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "303307253881",
+    "project_id": "home-rental-21654",
+    "storage_bucket": "home-rental-21654.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:303307253881:android:197fc1f0c188c027d84ca8",
+        "android_client_info": {
+          "package_name": "com.example.homerentalsystem"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC6IY39rXDZwoA0VmQ7Olg3jdkg0YlUoH0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
